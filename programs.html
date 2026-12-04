@@ -215,19 +215,6 @@
                 </dialog>
             </section>
 
-            <section class="campus-background" aria-labelledby="campus-background-title">
-                <p class="eyebrow">CAMPUS PROFILE / STA. MARIA, BULACAN</p>
-                <h2 id="campus-background-title">About ACLC College of Sta. Maria</h2>
-                <p>Explore the college's background, mission, vision, history, academic programs, and official contact channels.</p>
-                <div class="profile-details" aria-label="Campus profile details">
-                    <button class="profile-detail-button" type="button" data-profile-dialog-target="profile-about" aria-haspopup="dialog">ABOUT ACLC <span>01</span></button>
-                    <button class="profile-detail-button" type="button" data-profile-dialog-target="profile-mission" aria-haspopup="dialog">MISSION <span>02</span></button>
-                    <button class="profile-detail-button" type="button" data-profile-dialog-target="profile-vision" aria-haspopup="dialog">VISION <span>03</span></button>
-                    <button class="profile-detail-button" type="button" data-profile-dialog-target="profile-history" aria-haspopup="dialog">HISTORY &amp; PROGRAMS <span>04</span></button>
-                    <button class="profile-detail-button" type="button" data-profile-dialog-target="profile-contact" aria-haspopup="dialog">CONTACT &amp; INQUIRIES <span>05</span></button>
-                </div>
-            </section>
-
             <dialog class="profile-dialog" id="profile-about" aria-labelledby="profile-about-title">
                 <div class="profile-dialog__header">
                     <p class="eyebrow">CAMPUS PROFILE / 01</p>
@@ -288,6 +275,37 @@
                 </dl>
             </dialog>
         </main>
+        <footer class="campus-footer" aria-labelledby="campus-footer-title">
+            <div class="campus-footer__main">
+                <div class="campus-footer__brand">
+                    <img src="assets/logo.png" alt="ACLC College of Sta. Maria logo" width="62" height="62">
+                    <div>
+                        <p class="campus-footer__eyebrow">ACLC COLLEGE</p>
+                        <h2 id="campus-footer-title">Sta. Maria, Bulacan</h2>
+                    </div>
+                </div>
+
+                <nav class="campus-footer__links" aria-label="Campus information">
+                    <h3>Campus Information</h3>
+                    <button type="button" data-profile-dialog-target="profile-about">About ACLC</button>
+                    <button type="button" data-profile-dialog-target="profile-mission">Mission</button>
+                    <button type="button" data-profile-dialog-target="profile-vision">Vision</button>
+                    <button type="button" data-profile-dialog-target="profile-history">History &amp; Programs</button>
+                </nav>
+
+                <address class="campus-footer__contact">
+                    <h3>Contact Us</h3>
+                    <p>Sta. Maria, Bulacan, Philippines</p>
+                    <a href="tel:09171366167">0917-136-6167</a>
+                    <a href="mailto:sd_stamariacollege@ama.edu.ph">sd_stamariacollege@ama.edu.ph</a>
+                    <button type="button" data-profile-dialog-target="profile-contact">View inquiry details</button>
+                </address>
+            </div>
+            <div class="campus-footer__bottom">
+                <p>&copy; 2026 ACLC College of Sta. Maria</p>
+                <a href="index.html">Campus archive</a>
+            </div>
+        </footer>
     </div>
     <div id="program-modal-root"></div>
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
